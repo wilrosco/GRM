@@ -1,0 +1,22 @@
+.partner-selector {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.partner-label {
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.partner-select {
+  padding: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.partner-select:hover {
+  border-color: #999;
+  background-color: #f9f9f9;
+}

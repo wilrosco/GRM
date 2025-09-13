@@ -1,0 +1,21 @@
+.file-uploader {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.file-label {
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.file-input {
+  padding: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: border-color 0.2s;
+}
+
+.file-input:hover {
+  border-color: #999;
+}

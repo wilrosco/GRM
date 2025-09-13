@@ -1,0 +1,49 @@
+{
+  "name": "grm-platform",
+  "version": "1.0.0",
+  "description": "Global Rights Management platform for Recklass Rekkids",
+  "main": "server/server.js",
+  "scripts": {
+    "build": "tsc && react-scripts build",
+    "start": "npm run build && ts-node src/server/server.ts",
+    "dev": "ts-node src/server/server.ts",
+    "client": "react-scripts start",
+    "test": "jest",
+    "tsc": "tsc"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "zustand": "^4.3.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "eslint": "^9.35.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "jest": "^29.7.0",
+    "react-scripts": "^5.0.1",
+    "ts-jest": "^29.4.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^4.9.5"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+/* Layout general */
+.app-container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+}
+
+/* Encabezado */
+h1 {
+  text-align: center;
+  color: #1f2937;
+  margin-bottom: 24px;
+  font-size: 1.8rem;
+}
+
+/* Formulario */
+.form-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+  background-color: #f9fafb;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+/* Botón */
+.consult-btn {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  align-self: flex-start;
+}
+
+.consult-btn:hover {
+  background-color: #2563eb;
+}
+
+/* Inputs y selects ya vienen de los componentes, solo agregamos algo de margen */
+input[type="file"],
+select,
+input[type="date"],
+input[type="text"] {
+  margin-top: 4px;
+}
+
+/* Error */
+.error-message {
+  color: #dc2626;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+/* ContractsGrid separado del form */
+.contracts-grid-wrapper {
+  margin-top: 16px;
+}
